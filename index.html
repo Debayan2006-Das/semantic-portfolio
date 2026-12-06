@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern, responsive personal portfolio website.">
+  <title>Debayan Das | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Debayan Das home"><span class="brand-mark">D</span><span>Debayan<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark theme" title="Toggle theme">◐</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR LEARNING & OPPORTUNITIES</p>
+        <h1>Hi, I'm <span class="gradient-text">Debayan Das.</span><br> I build for the web.</h1>
+        <p class="hero-description">A BCA student and aspiring full-stack developer, learning to turn ideas into useful, clean and responsive digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>01</strong><span>Curiosity first</span></div>
+          <div><strong>02</strong><span>Build & improve</span></div>
+          <div><strong>03</strong><span>Keep learning</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative developer illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window">
+          <div class="window-top"><span></span><span></span><span></span><small>developer.js</small></div>
+          <div class="code-content">
+            <p><span class="code-purple">const</span> developer = {</p>
+            <p class="indent">name: <span class="code-green">'Debayan'</span>,</p>
+            <p class="indent">role: <span class="code-green">'BCA Student'</span>,</p>
+            <p class="indent">focus: [</p>
+            <p class="indent double"><span class="code-green">'Web Development'</span>,</p>
+            <p class="indent double"><span class="code-green">'Python'</span></p>
+            <p class="indent">],</p>
+            <p class="indent">learning: <span class="code-blue">true</span></p>
+            <p>};</p>
+            <p class="code-comment">// always building something</p>
+          </div>
+        </div>
+        <div class="floating-chip chip-html">HTML5</div>
+        <div class="floating-chip chip-css">CSS3</div>
+        <div class="floating-chip chip-js">JS</div>
+        <div class="visual-glow"></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="section-kicker">A LITTLE INTRODUCTION</p>
+          <h2 class="section-title">Curious mind.<br><span class="gradient-text">Creative builder.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>I'm Debayan, a Bachelor of Computer Applications (BCA) student interested in web development and technology. I enjoy learning how websites work, experimenting with code and improving projects step by step.</p>
+          <p>My current goal is to strengthen my programming fundamentals and grow into a full-stack developer. I believe consistent practice and real projects are the best way to learn.</p>
+          <a class="text-link" href="#contact">Let's connect <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="section-kicker">WHAT I'M LEARNING</p>
+        <h2 class="section-title">Skills & <span class="gradient-text">toolbox.</span></h2>
+        <p class="section-subtitle">Technologies and concepts I'm exploring as I grow as a developer.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>HTML & CSS</h3><p>Semantic structure, styling, layouts and responsive design.</p><span class="skill-tag">Frontend</span></article>
+        <article class="skill-card"><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Learning programming logic and interactive web experiences.</p><span class="skill-tag">Frontend</span></article>
+        <article class="skill-card"><div class="skill-icon">Py</div><h3>Python</h3><p>Building a foundation in syntax, functions and problem solving.</p><span class="skill-tag">Programming</span></article>
+        <article class="skill-card"><div class="skill-icon">ML</div><h3>Basic Machine Learning</h3><p>Exploring introductory machine-learning concepts and ideas.</p><span class="skill-tag">Exploring</span></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">SELECTED PRACTICE WORK</p>
+          <h2 class="section-title">Things I'm <span class="gradient-text">building.</span></h2>
+          <p class="section-subtitle">A few project ideas that help me practise and apply what I learn.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-art art-one"><span class="art-symbol">⌘</span><span class="art-label">01 / WEB</span></div>
+            <div class="project-body"><div class="project-topline"><span>WEB DEVELOPMENT</span><span>01</span></div><h3>Personal Portfolio</h3><p>A responsive personal website to introduce myself, share my skills and showcase my work.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art art-two"><span class="art-symbol">＋</span><span class="art-label">02 / PYTHON</span></div>
+            <div class="project-body"><div class="project-topline"><span>PYTHON</span><span>02</span></div><h3>Interactive Calculator</h3><p>A beginner-friendly command-line calculator with arithmetic and simple unit conversions.</p><div class="project-tags"><span>Python</span><span>Functions</span><span>Loops</span></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art art-three"><span class="art-symbol">▦</span><span class="art-label">03 / UI DESIGN</span></div>
+            <div class="project-body"><div class="project-topline"><span>UI PRACTICE</span><span>03</span></div><h3>Responsive Dashboard</h3><p>A dashboard layout concept practising CSS Grid, Flexbox and mobile-first design.</p><div class="project-tags"><span>CSS Grid</span><span>Flexbox</span><span>Responsive</span></div></div>
+          </article>
+        </div>
+        <p class="projects-note">These are practice-project descriptions. Add your real project links and screenshots as you complete them.</p>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="contact-panel">
+        <div><p class="section-kicker">HAVE A PROJECT IN MIND?</p><h2 class="section-title">Let's make something <span class="gradient-text">useful.</span></h2><p class="contact-copy">I'm always interested in learning, collaborating and connecting with people who enjoy building things.</p></div>
+        <a class="button button-primary" href="mailto:debayandas234@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">D</span><span>Debayan<span class="brand-dot">.</span></span></a><p>Designed & built with curiosity. © <span id="year"></span> Debayan Das.</p><a href="#home" class="back-top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
